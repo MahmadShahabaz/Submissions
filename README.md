@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/MahmadShahabaz/Submissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0037-sudoku-solver](https://github.com/MahmadShahabaz/Submissions/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/MahmadShahabaz/Submissions/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/MahmadShahabaz/Submissions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/MahmadShahabaz/Submissions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/MahmadShahabaz/Submissions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/MahmadShahabaz/Submissions/tree/master/0079-word-search) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/MahmadShahabaz/Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/MahmadShahabaz/Submissions/tree/master/0012-integer-to-roman) |
 | [0037-sudoku-solver](https://github.com/MahmadShahabaz/Submissions/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/MahmadShahabaz/Submissions/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/MahmadShahabaz/Submissions/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/MahmadShahabaz/Submissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/MahmadShahabaz/Submissions/tree/master/0217-contains-duplicate) |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/MahmadShahabaz/Submissions/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/MahmadShahabaz/Submissions/tree/master/0049-group-anagrams) |
 | [0164-maximum-gap](https://github.com/MahmadShahabaz/Submissions/tree/master/0164-maximum-gap) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MahmadShahabaz/Submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/MahmadShahabaz/Submissions/tree/master/0217-contains-duplicate) |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/MahmadShahabaz/Submissions/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/MahmadShahabaz/Submissions/tree/master/0012-integer-to-roman) |
 | [0038-count-and-say](https://github.com/MahmadShahabaz/Submissions/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/MahmadShahabaz/Submissions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/MahmadShahabaz/Submissions/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/MahmadShahabaz/Submissions/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/MahmadShahabaz/Submissions/tree/master/0139-word-break) |

@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/MahmadShahabaz/Submissions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/MahmadShahabaz/Submissions/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/MahmadShahabaz/Submissions/tree/master/0012-integer-to-roman) |
+| [0032-longest-valid-parentheses](https://github.com/MahmadShahabaz/Submissions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/MahmadShahabaz/Submissions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/MahmadShahabaz/Submissions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/MahmadShahabaz/Submissions/tree/master/0067-add-binary) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MahmadShahabaz/Submissions/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/MahmadShahabaz/Submissions/tree/master/0032-longest-valid-parentheses) |
 | [0139-word-break](https://github.com/MahmadShahabaz/Submissions/tree/master/0139-word-break) |
 ## Trie
 |  |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/MahmadShahabaz/Submissions/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MahmadShahabaz/Submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/MahmadShahabaz/Submissions/tree/master/0234-palindrome-linked-list) |
 ## Recursion
@@ -223,4 +226,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MahmadShahabaz/Submissions/tree/master/0005-longest-palindromic-substring) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/MahmadShahabaz/Submissions/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->

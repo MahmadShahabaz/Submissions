@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/MahmadShahabaz/Submissions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MahmadShahabaz/Submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/MahmadShahabaz/Submissions/tree/master/0226-invert-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/MahmadShahabaz/Submissions/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Matrix
 |  |
 | ------- |
@@ -194,11 +195,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/MahmadShahabaz/Submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/MahmadShahabaz/Submissions/tree/master/0226-invert-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/MahmadShahabaz/Submissions/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/MahmadShahabaz/Submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/MahmadShahabaz/Submissions/tree/master/0226-invert-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/MahmadShahabaz/Submissions/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Breadth-First Search
 |  |
 | ------- |

@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/MahmadShahabaz/Submissions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/MahmadShahabaz/Submissions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/MahmadShahabaz/Submissions/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/MahmadShahabaz/Submissions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/MahmadShahabaz/Submissions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/MahmadShahabaz/Submissions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MahmadShahabaz/Submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/MahmadShahabaz/Submissions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/MahmadShahabaz/Submissions/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/MahmadShahabaz/Submissions/tree/master/0012-integer-to-roman) |
+| [0066-plus-one](https://github.com/MahmadShahabaz/Submissions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/MahmadShahabaz/Submissions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/MahmadShahabaz/Submissions/tree/master/0069-sqrtx) |
 ## Simulation

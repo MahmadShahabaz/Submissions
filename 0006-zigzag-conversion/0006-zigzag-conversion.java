@@ -12,6 +12,8 @@ class Solution {
             rows[i] = new StringBuilder();
         }
 
+        
+
         int row = 0;
         int direction = 1;
 

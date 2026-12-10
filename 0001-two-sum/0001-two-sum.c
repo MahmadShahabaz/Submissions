@@ -11,6 +11,8 @@ int* twoSum(int* nums, int  N, int target, int* returnSize){
                 return arr;
             }
         }
+
+          
     }
     return arr;
 }

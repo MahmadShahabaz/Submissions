@@ -4,7 +4,7 @@ class Solution {
 
         if(numRows == 1 || numRows >= s.length()) {
             return s;
-        }
+        }    
         
         
         StringBuilder[] rows = new StringBuilder[numRows];

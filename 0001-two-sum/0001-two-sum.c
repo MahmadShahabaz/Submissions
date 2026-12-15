@@ -10,6 +10,8 @@ int* twoSum(int* nums, int  N, int target, int* returnSize){
 
 
 
+
+
                 
                 arr[0] = i; arr[1] = j;
                 return arr;

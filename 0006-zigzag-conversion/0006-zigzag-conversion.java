@@ -6,6 +6,11 @@ class Solution {
             return s;
         }    
         
+
+
+
+
+        
         
         StringBuilder[] rows = new StringBuilder[numRows];
 

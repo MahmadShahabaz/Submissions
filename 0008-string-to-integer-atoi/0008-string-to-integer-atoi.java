@@ -6,13 +6,7 @@ class Solution {
 
         while (i < n && s.charAt(i) == ' ') {
             i++;
-        }
-
-
-
-
-
-        
+        }       
 
         int sign = 1;
 

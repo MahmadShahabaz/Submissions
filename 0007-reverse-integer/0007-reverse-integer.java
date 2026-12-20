@@ -12,6 +12,9 @@ class Solution {
                 return 0;
             }
 
+
+            
+
             if (rev < Integer.MIN_VALUE / 10 || 
                 (rev == Integer.MIN_VALUE / 10 && digit < -8)) {
                 return 0;
